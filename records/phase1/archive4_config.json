@@ -1,0 +1,82 @@
+{
+  "SMOKE": false,
+  "SEED": 42,
+  "JOBS": 2,
+  "MAIN_CAP": 20000,
+  "OUTER_FOLDS": 5,
+  "INNER_FOLDS": 3,
+  "CF_FOLDS": 3,
+  "ANCHORS": 32,
+  "BLOCK": 128,
+  "SHRINK": 0.05,
+  "MODELS": [
+    "SVM",
+    "kNN",
+    "RF",
+    "XGB"
+  ],
+  "OUTER_MODE": "iid",
+  "STRICT_HISTORICAL_MATCH": true,
+  "GLOBAL_CONTROL": true,
+  "RUN_SCALABILITY": true,
+  "SCALE_SIZES": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    20000
+  ],
+  "NOISE_LEVELS": [
+    0.0,
+    0.05,
+    0.1
+  ],
+  "ROBUST_MODELS": [
+    "SVM",
+    "kNN"
+  ],
+  "GRID": [
+    {
+      "id": "a",
+      "k": 15,
+      "beta": 0.5,
+      "rho": 0.0,
+      "lam": 0.5
+    },
+    {
+      "id": "b",
+      "k": 50,
+      "beta": 0.5,
+      "rho": 0.5,
+      "lam": 1.0
+    },
+    {
+      "id": "c",
+      "k": 15,
+      "beta": 0.8,
+      "rho": 0.5,
+      "lam": 1.0
+    },
+    {
+      "id": "d",
+      "k": 50,
+      "beta": 0.3,
+      "rho": 0.0,
+      "lam": 0.5
+    }
+  ],
+  "release_fingerprint": "140243b5cd8537c4e134e1a34b1a2175e2a2d07b3baeb21e98408fa65c9b80ae",
+  "schema": "lcb-supp-v1",
+  "dataset_scope": "MNIST",
+  "primary_metric": "macro_f1",
+  "primary_group": "MNIST",
+  "primary_arm": "H_matched_local vs H_matched_global",
+  "selection": "same frozen LCB grid; baseline grid k=15/50 x lambda=.5/1",
+  "classifier": "SVM RBF C=1 fixed gamma from X; kNN k=5; RF/XGB 100 trees (smoke 5)",
+  "crossfit": "label-independent KFold or GroupKFold; reference-only fit",
+  "sampling": "same constrained stratified quota",
+  "status": "exploratory supplements; frozen external validation optional",
+  "matched_config": "B (second original grid entry)",
+  "group_targets": []
+}

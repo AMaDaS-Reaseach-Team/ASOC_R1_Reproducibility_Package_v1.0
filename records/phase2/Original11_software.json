@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "psutil": "5.9.5",
+    "matplotlib": "3.10.0",
+    "threadpoolctl": "3.8.0"
+  }
+}

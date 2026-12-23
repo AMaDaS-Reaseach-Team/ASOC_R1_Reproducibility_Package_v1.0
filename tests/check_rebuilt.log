@@ -1,0 +1,13 @@
+PASS dataset,classifier,arm 240 rows, 4 numeric fields
+PASS dataset,classifier,arm 240 rows, 4 numeric fields
+PASS first,second,classifier,metric 48 rows, 7 numeric fields
+PASS classifier,metric 12 rows, 2 numeric fields
+PASS classifier,metric,arm 60 rows, 1 numeric fields
+PASS arm 4 rows, 4 numeric fields
+PASS metric,arm 12 rows, 7 numeric fields
+PASS classifier,metric 12 rows, 7 numeric fields
+PASS classifier 4 rows, 7 numeric fields
+PASS classifier 4 rows, 8 numeric fields
+Grouped rows regenerated: 24
+PASS sample_seed,classifier,arm 18 rows, 1 numeric fields
+PASS all regression checks; archived timings/figures checked numerically, not a new hardware benchmark.

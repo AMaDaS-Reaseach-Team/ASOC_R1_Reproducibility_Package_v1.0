@@ -1,0 +1,86 @@
+[
+  {
+    "upload": "ASOC_R1_Supplement_Audit_Colab(1).ipynb",
+    "path": "notebooks/ASOC_R1_Supplement_Audit_Colab.ipynb",
+    "sha256": "1e340926d1da54d116d76d7a833251ea0d4323bbca71471ec67f3447089b67fb"
+  },
+  {
+    "upload": "PAPER1_LCB_Phase2_Bank_Covertype(1).ipynb",
+    "path": "notebooks/PAPER1_LCB_Phase2_Bank_Covertype.ipynb",
+    "sha256": "cdd88efe974eb39f74c3c81124d0e0791715e140ddf68cc232acbbe6653459f3"
+  },
+  {
+    "upload": "PAPER1_LCB_Phase2_MNIST_Only(1).ipynb",
+    "path": "notebooks/PAPER1_LCB_Phase2_MNIST_Only.ipynb",
+    "sha256": "8970387e4b48a8e8b7582f49f06727d07d19a6342c353815029a0ad9e7c08701"
+  },
+  {
+    "upload": "PAPER1_LCB_Phase2_Original11(1).ipynb",
+    "path": "notebooks/PAPER1_LCB_Phase2_Original11.ipynb",
+    "sha256": "22477df93332553924b1709c08ae8dcccd09aea7e213bd2cacab0152b01fb564"
+  },
+  {
+    "upload": "PAPER1_LCB_Phase2_Original9(1).ipynb",
+    "path": "notebooks/PAPER1_LCB_Phase2_Original9.ipynb",
+    "sha256": "e3e017782d61cf5c7671809d71fdc81538860758f3003d94dcb0cb4d5842b8cf"
+  },
+  {
+    "upload": "main_experiments.ipynb",
+    "path": "notebooks/main_experiments.ipynb",
+    "sha256": "b3f6fe2090da90f168e3535cc044d0ada15277f5ef2b53a7f90d9333bae64833",
+    "source_export": "code/main_experiments.py",
+    "export_sha256": "1ee77a046f0996b41b41e1393f1733668434dc9bce00cd09a0880ad3046ce020"
+  },
+  {
+    "upload": "supplementary_experiments.ipynb",
+    "path": "notebooks/supplementary_experiments.ipynb",
+    "sha256": "943f7f906cbb6e53bb4de16fc98df48ae42323dc3173fa39980a07a5a762aae7",
+    "source_export": "code/supplementary_experiments.py",
+    "export_sha256": "0e1d9f77f2fbd69ce8fe268e78b9aac3ac1b522cc25ad5e0ff5543037c39ae0f"
+  },
+  {
+    "upload": "ASOC_R1_new_audit_backup_6 small data_cover(1).zip",
+    "path": "records/replay_backups/ASOC_R1_new_audit_backup_6 small data_cover.zip",
+    "sha256": "098664af2b1baf819af93c6e7f5d429a44ae99091ee46771a21f7ecf7d620ed0"
+  },
+  {
+    "upload": "ASOC_R1_new_audit_backup_bank_shuttle(1).zip",
+    "path": "records/replay_backups/ASOC_R1_new_audit_backup_bank_shuttle.zip",
+    "sha256": "e804e0c3adc2e6058c31c9e24904e9fc0ac5d2430c2d8f8c3a7e4c18028f7747"
+  },
+  {
+    "upload": "ASOC_R1_new_audit_backup_magic_adult(1).zip",
+    "path": "records/replay_backups/ASOC_R1_new_audit_backup_magic_adult.zip",
+    "sha256": "664c962d31cdee4de0a8ea7eff3c68b3391b2bd014dc88b127b62b3deacef14f"
+  },
+  {
+    "upload": "ASOC_R1_new_audit_backup_minst(1).zip",
+    "path": "records/replay_backups/ASOC_R1_new_audit_backup_minst.zip",
+    "sha256": "5fb0bb8ea398b30f42a821535f5bcf7510e0f3fde6491bac95146d21420add87"
+  },
+  {
+    "upload": "PAPER1_R1_Phase2_Complete(1).zip",
+    "path": "records/phase2_checkpoints/PAPER1_R1_Phase2_Complete.zip",
+    "sha256": "917a69668811e62c31546d853e8cec4620f094762d6f16b7cac28523ebfe52db"
+  },
+  {
+    "upload": "phase2_v1_MNIST_Only_20261214_135300(1).zip",
+    "path": "records/phase2_checkpoints/phase2_v1_MNIST_Only_20261214_135300.zip",
+    "sha256": "1b3c60ee0b60066c6e986b42e3eeec7719d5c7d355776263e912a6b8c0674a52"
+  },
+  {
+    "upload": "phase2_v1_Original11_20261214_212416(1).zip",
+    "path": "records/phase2_checkpoints/phase2_v1_Original11_20261214_212416.zip",
+    "sha256": "e1e5d9f3a6e2513edbb2b6904d6870a39542c39363e5badbcb1eb52de2aad77a"
+  },
+  {
+    "upload": "README(1).md",
+    "path": "docs/README_author.md",
+    "sha256": "783a31b9d182f727e84e95224e64fefdb7f32308ad67476f2d1bba01105082cd"
+  },
+  {
+    "upload": "requirements(1).txt",
+    "path": "docs/requirements-author.txt",
+    "sha256": "5c1c45aa2ec8ea54f21dd80d421669d0dc106468ac46bf082f528964c3bafe0a"
+  }
+]

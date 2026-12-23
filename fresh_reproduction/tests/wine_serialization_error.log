@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/72b7cfc5e820/repro_package/code/run_with_params.py", line 56, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/scratch/72b7cfc5e820/repro_package/code/run_with_params.py", line 43, in main
+    audit.main()
+    ~~~~~~~~~~^^
+  File "/workspace/scratch/72b7cfc5e820/repro_package/code/run_audit.py", line 251, in main
+    tmp=path.with_suffix(".tmp");tmp.write_text(json.dumps(dict(dataset=name,fold=i,result=result),allow_nan=False));tmp.replace(path)
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.13/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.13/json/encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+ValueError: Out of range float values are not JSON compliant: nan

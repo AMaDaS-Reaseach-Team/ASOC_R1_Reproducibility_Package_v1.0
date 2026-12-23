@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "smoke": false,
+  "models": [
+    "SVM",
+    "kNN",
+    "RF",
+    "XGB"
+  ],
+  "code_sha256": {
+    "run_audit.py": "e512a587c2cd9d08528711708bb4c100a4651f809b001c4f3bf97602d6f633d5",
+    "frozen_core.py": "63d002e01d2ac1d20579fe75afffcb0764feebc72f0548a1624207e338e3dee5"
+  }
+}

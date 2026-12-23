@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "profile_local_equivalence",
+    "profile_distance_equivalence",
+    "simplex",
+    "baseline_shapes",
+    "lambda_zero_coordinates"
+  ]
+}

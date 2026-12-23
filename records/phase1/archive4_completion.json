@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "smoke": false,
+  "datasets": [
+    "mnist_784"
+  ],
+  "iid_rows": 140,
+  "inner_rows": 480,
+  "purity_rows": 80000,
+  "grouped_rows": 0,
+  "historical_reused": true,
+  "external_included": false
+}

@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "reflexivity and beta antitonicity",
+    "independent cover oracle",
+    "nearest deterministic tie and query-batch invariance",
+    "simplex",
+    "class correction",
+    "zero-cover fallback",
+    "own-label perturbation invariant in crossfit",
+    "query batch invariant",
+    "no query label argument"
+  ],
+  "n": 9
+}

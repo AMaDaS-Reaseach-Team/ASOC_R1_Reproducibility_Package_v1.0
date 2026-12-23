@@ -1,0 +1,80 @@
+{
+  "SMOKE": false,
+  "SEED": 42,
+  "JOBS": 2,
+  "MAIN_CAP": 20000,
+  "OUTER_FOLDS": 5,
+  "INNER_FOLDS": 3,
+  "CF_FOLDS": 3,
+  "ANCHORS": 32,
+  "BLOCK": 128,
+  "SHRINK": 0.05,
+  "MODELS": [
+    "SVM",
+    "kNN",
+    "RF",
+    "XGB"
+  ],
+  "OUTER_MODE": "iid",
+  "STRICT_HISTORICAL_MATCH": true,
+  "GLOBAL_CONTROL": true,
+  "RUN_SCALABILITY": true,
+  "SCALE_SIZES": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    20000
+  ],
+  "NOISE_LEVELS": [
+    0.0,
+    0.05,
+    0.1
+  ],
+  "ROBUST_MODELS": [
+    "SVM",
+    "kNN"
+  ],
+  "GRID": [
+    {
+      "id": "a",
+      "k": 15,
+      "beta": 0.5,
+      "rho": 0.0,
+      "lam": 0.5
+    },
+    {
+      "id": "b",
+      "k": 50,
+      "beta": 0.5,
+      "rho": 0.5,
+      "lam": 1.0
+    },
+    {
+      "id": "c",
+      "k": 15,
+      "beta": 0.8,
+      "rho": 0.5,
+      "lam": 1.0
+    },
+    {
+      "id": "d",
+      "k": 50,
+      "beta": 0.3,
+      "rho": 0.0,
+      "lam": 0.5
+    }
+  ],
+  "release_fingerprint": "8b7104462f31bd0d7ae6496f0cc84e3f1ea59d9ba62ce1f5a67c657adf219b11",
+  "schema": "lcb-v2-no-mnist",
+  "dataset_scope": "Original11 + Selected12, 20 unique datasets, MNIST deferred",
+  "primary_metric": "macro_f1",
+  "primary_group": "Original11",
+  "primary_arm": "H_local vs X",
+  "selection": "inner mean macro-F1; deterministic grid order ties; gate separately",
+  "classifier": "SVM RBF C=1 fixed gamma from X per training partition; kNN k=5; RF/XGB 100 trees (smoke 5)",
+  "crossfit": "label-independent KFold or GroupKFold; preprocess/anchors fitted on refs only",
+  "sampling": "same constrained stratified quota as original",
+  "status": "exploratory post-benchmark model development"
+}

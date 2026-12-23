@@ -1,0 +1,9 @@
+Collecting cloudpickle
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting six
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: six, cloudpickle
+
+Successfully installed cloudpickle-3.1.3 six-1.17.0

@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "smoke": false,
+  "datasets": [
+    "mnist_784"
+  ],
+  "outer_records": 160,
+  "inner_records": 540,
+  "noise_records": 60,
+  "groups": {
+    "MNIST_only": [
+      "mnist_784"
+    ]
+  }
+}

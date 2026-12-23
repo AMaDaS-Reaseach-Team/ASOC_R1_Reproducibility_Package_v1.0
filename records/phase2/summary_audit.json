@@ -1,0 +1,12 @@
+{
+  "summary_rows": {
+    "controls": 132,
+    "baselines": 48,
+    "sensitivity": 220
+  },
+  "max_errors": {
+    "controls": 2.220446049250313e-16,
+    "baselines": 2.220446049250313e-16,
+    "sensitivity": 3.3306690738754696e-16
+  }
+}

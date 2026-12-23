@@ -1,0 +1,2 @@
+PASS: original/cross-fitted/query features and predictions are identical to frozen core on Wine outer fold 0.
+This is an interface equivalence test, not a serialization/reload test or a full benchmark rerun.

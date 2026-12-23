@@ -1,0 +1,13 @@
+dataset,retained,cross_fold_duplicate_rows,cross_fold_duplicate_percent
+adult,20000,76,0.38
+bank,20000,0,0.0
+breast,569,0,0.0
+covertype,20000,0,0.0
+heart-statlog,270,0,0.0
+magic,19020,178,0.935856992639327
+mnist_784,20000,0,0.0
+page-blocks,5473,109,1.9915951032340582
+segment,2310,346,14.978354978354979
+shuttle,20000,0,0.0
+vehicle,846,0,0.0
+wine,178,0,0.0

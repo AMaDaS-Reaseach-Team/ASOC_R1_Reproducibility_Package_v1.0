@@ -1,0 +1,12 @@
+{
+  "controls": 570,
+  "control_inner": 1920,
+  "sensitivity": 950,
+  "baselines": 220,
+  "baseline_inner": 2640,
+  "profile_runs": 18,
+  "cases": 1,
+  "smoke": false,
+  "scope": "Original11",
+  "archived_reuse_eligible": true
+}

@@ -1,0 +1,5 @@
+{
+  "completed_folds": 5,
+  "all_invariance_passed": true,
+  "note": "Check archive agreement and model serialization separately. Partial runs are not full evidence."
+}

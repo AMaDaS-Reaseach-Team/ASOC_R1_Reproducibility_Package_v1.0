@@ -1,0 +1,4 @@
+shuttle 42 raw sample, hash, regenerated outer and inner IDs PASS
+Exported 20000 sample IDs, 80000 inner IDs and 240000 cross-fit query assignments.
+For each (dataset, sample_seed, outer_fold, inner_fold), reference IDs are the complement of each cf_fold; inner_fold=-1 denotes full outer training.
+Cross-fit IDs regenerated using the installed sklearn; use exact original environment for bitwise reproducibility.

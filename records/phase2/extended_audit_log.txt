@@ -1,0 +1,11 @@
+  metric              arm  mean_rank
+macro_f1      H_Fuzzy_kNN   3.041667
+macro_f1          H_local   3.458333
+macro_f1       H_distance   4.666667
+macro_f1              SVD   4.666667
+macro_f1 H_GraphDiffusion   4.833333
+macro_f1    GraphFeatures   5.250000
+macro_f1              PCA   5.416667
+macro_f1                X   6.583333
+macro_f1   AnchorSpectral   7.083333
+{'sample_hash_phase1': 12, 'phase1_outer_assignments': 128666, 'phase1_inner_assignments': 514664, 'outer_hash_checks': 110, 'inner_hash_checks': 330, 'class_count_groups': 22, 'outer_assignment_rows': 328666, 'inner_assignment_rows': 1314664, 'controls_binary_auc': 270, 'baselines_binary_auc': 100, 'sensitivity_binary_auc': 450}

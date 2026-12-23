@@ -1,0 +1,67 @@
+{
+  "folds": 60,
+  "datasets": 12,
+  "inner_assignments": 514664,
+  "inner_in_outer_test": 0,
+  "bootstrap_dataset_order": [
+    "wine",
+    "heart-statlog",
+    "breast",
+    "vehicle",
+    "segment",
+    "page-blocks",
+    "magic",
+    "adult",
+    "bank",
+    "shuttle",
+    "covertype",
+    "mnist_784"
+  ],
+  "test_rows": 128666,
+  "serialization_mismatches": 55,
+  "oof_rows": 2058656,
+  "verified_cases": 169,
+  "metrics": 960,
+  "invariance": 960,
+  "calls": 1920,
+  "archive_comparable": 840,
+  "max_archive_abs": {
+    "accuracy": 1.1102230246251565e-16,
+    "macro_f1": 1.1102230246251565e-16,
+    "balanced_accuracy": 1.1102230246251565e-16
+  },
+  "archive_differences_gt_1e_12": {
+    "accuracy": 0,
+    "macro_f1": 0,
+    "balanced_accuracy": 0
+  },
+  "input_sha256": {
+    "ASOC_R1_new_audit_backup_6 small data_cover.zip": "098664af2b1baf819af93c6e7f5d429a44ae99091ee46771a21f7ecf7d620ed0",
+    "ASOC_R1_new_audit_backup_bank_shuttle.zip": "e804e0c3adc2e6058c31c9e24904e9fc0ac5d2430c2d8f8c3a7e4c18028f7747",
+    "ASOC_R1_new_audit_backup_magic_adult.zip": "664c962d31cdee4de0a8ea7eff3c68b3391b2bd014dc88b127b62b3deacef14f",
+    "ASOC_R1_new_audit_backup_minst.zip": "5fb0bb8ea398b30f42a821535f5bcf7510e0f3fde6491bac95146d21420add87"
+  },
+  "environment": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "smoke": false,
+    "models": [
+      "SVM",
+      "kNN",
+      "RF",
+      "XGB"
+    ],
+    "code_sha256": {
+      "run_audit.py": "e512a587c2cd9d08528711708bb4c100a4651f809b001c4f3bf97602d6f633d5",
+      "frozen_core.py": "63d002e01d2ac1d20579fe75afffcb0764feebc72f0548a1624207e338e3dee5"
+    }
+  }
+}

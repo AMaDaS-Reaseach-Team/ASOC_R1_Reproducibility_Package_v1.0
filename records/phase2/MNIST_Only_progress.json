@@ -1,0 +1,12 @@
+{
+  "controls": 90,
+  "control_inner": 480,
+  "sensitivity": 150,
+  "baselines": 20,
+  "baseline_inner": 240,
+  "profile_runs": 18,
+  "cases": 1,
+  "smoke": false,
+  "scope": "MNIST_Only",
+  "archived_reuse_eligible": true
+}

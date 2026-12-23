@@ -1,0 +1,13 @@
+dataset,provider,identifier,openml_id,openml_version,source_md5,original_n,retained_n,raw_d,class_count,label_vocabulary_json
+wine,sklearn,load_wine,,,,178,178,13,3,"[""0"", ""1"", ""2""]"
+heart-statlog,openml,heart-statlog,53,1,65dd57335c2c0e458cf83b22af8db16b,270,270,13,2,"[""absent"", ""present""]"
+breast,sklearn,load_breast_cancer,,,,569,569,30,2,"[""0"", ""1""]"
+vehicle,openml,vehicle,54,1,fbba18157b188f309d772f9ca4e578f5,846,846,18,4,"[""bus"", ""opel"", ""saab"", ""van""]"
+segment,openml,segment,36,1,037621812203bfd85c8dab1d7f16ebc6,2310,2310,19,7,"[""brickface"", ""cement"", ""foliage"", ""grass"", ""path"", ""sky"", ""window""]"
+page-blocks,openml,page-blocks,30,1,7883524a483cd354918d3e20c0b5842d,5473,5473,10,5,"[""1"", ""2"", ""3"", ""4"", ""5""]"
+magic,openml,MagicTelescope,1120,1,f6dee76810bd7211716fee7b2b0317cb,19020,19020,10,2,"[""g"", ""h""]"
+adult,openml,adult,179,1,19637eed23a4df49437a143b0f38c0b8,48842,20000,14,2,"[""<=50K"", "">50K""]"
+bank,openml,bank-marketing,1461,1,b29d2eb78e508569fd41172c97bda00e,45211,20000,16,2,"[""1"", ""2""]"
+shuttle,openml,shuttle,40685,1,898301c06eebd6e4bbb893bf65d0ae92,58000,20000,9,7,"[""1"", ""2"", ""3"", ""4"", ""5"", ""6"", ""7""]"
+covertype,sklearn,fetch_covtype,,,,581012,20000,54,7,"[""1"", ""2"", ""3"", ""4"", ""5"", ""6"", ""7""]"
+mnist_784,openml,mnist_784,554,1,0298d579eb1b86163de7723944c7e495,70000,20000,784,10,"[""0"", ""1"", ""2"", ""3"", ""4"", ""5"", ""6"", ""7"", ""8"", ""9""]"

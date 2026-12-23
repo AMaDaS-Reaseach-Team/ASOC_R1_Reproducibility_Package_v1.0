@@ -1,0 +1,209 @@
+Original11 snapshots diff {'last_requested_run.json'} changed []
+progress {'controls': 570, 'control_inner': 1920, 'sensitivity': 950, 'baselines': 220, 'baseline_inner': 2640, 'profile_runs': 18, 'cases': 1, 'smoke': False, 'scope': 'Original11', 'archived_reuse_eligible': True}
+MNIST_Only snapshots diff {'last_requested_run.json'} changed []
+progress {'controls': 90, 'control_inner': 480, 'sensitivity': 150, 'baselines': 20, 'baseline_inner': 240, 'profile_runs': 18, 'cases': 1, 'smoke': False, 'scope': 'MNIST_Only', 'archived_reuse_eligible': True}
+manifest 1730 checkpoints 648
+controls 660 12
+sensitivity 1100 12
+baselines 240 12
+control_inner 2400 5
+baseline_inner 2880 12
+origin sample_seed  origin        
+42           phase1_archive    360
+137          phase2_refit      150
+271          phase2_refit      150
+dtype: int64
+old arms ['X' 'H_local' 'H_distance' 'H_Fuzzy_kNN' 'H_GraphDiffusion']
+old maxdiff [('accuracy', np.float64(0.0)), ('balanced_accuracy', np.float64(0.0)), ('macro_f1', np.float64(0.0)), ('roc_auc', np.float64(0.0))]
+lambda0 maxdiff [('accuracy', np.float64(5.551115123125783e-16)), ('balanced_accuracy', np.float64(5.551115123125783e-16)), ('macro_f1', np.float64(4.996003610813204e-16)), ('roc_auc', np.float64(4.440892098500626e-16))]
+BASE
+                  accuracy  balanced_accuracy   macro_f1    roc_auc
+arm                                                               
+AnchorSpectral  89.147247          76.021932  77.228407  91.934685
+GraphFeatures   89.258984          76.294028  77.529849  92.022243
+H_distance      89.760004          78.927264  80.184628  91.607110
+H_local         89.877422          79.532997  80.711683  91.772744
+PCA             89.714093          76.548926  77.837852  92.057220
+SVD             89.804215          76.602839  77.902130  91.999898
+X               89.216440          75.731805  76.953287  92.021006
+STATS
+            metric            arm    delta  W        p       rb  wins  ties  losses        lo       hi     holm
+         accuracy            PCA 0.163329 19 0.240234 0.424242     8     1       3 -1.054794 1.134627 0.480469
+         accuracy            SVD 0.073207 27 0.380371 0.307692     8     0       4 -1.064581 1.032760 0.480469
+         accuracy AnchorSpectral 0.730175 13 0.083008 0.606061     8     1       3  0.150890 1.429205 0.332031
+         accuracy  GraphFeatures 0.618437 14 0.101562 0.575758     8     1       3  0.063099 1.305207 0.332031
+balanced_accuracy            PCA 2.984071 18 0.206055 0.454545     7     1       4 -0.426943 7.911758 0.412109
+balanced_accuracy            SVD 2.930159 26 0.339355 0.333333     7     0       5 -0.516774 7.911307 0.412109
+balanced_accuracy AnchorSpectral 3.511066  7 0.018555 0.787879     9     1       2  0.426893 7.851860 0.074219
+balanced_accuracy  GraphFeatures 3.238970 13 0.083008 0.606061     7     1       4  0.321250 7.136828 0.249023
+         macro_f1            PCA 2.873832 17 0.174805 0.484848     8     1       3 -0.592765 7.661504 0.349609
+         macro_f1            SVD 2.809553 24 0.266113 0.384615     8     0       4 -0.627413 7.690540 0.349609
+         macro_f1 AnchorSpectral 3.483276  6 0.013672 0.818182    10     1       1  0.437108 7.648381 0.054688
+         macro_f1  GraphFeatures 3.181835 12 0.067383 0.636364     8     1       3  0.338045 6.895941 0.202148
+REPEAT per seed
+ arm                     H_distance    H_local          X       H-X       H-D
+classifier sample_seed                                                      
+SVM        42            71.533793  72.565444  66.099150  6.466295  1.031652
+           137           71.902702  71.356115  65.492368  5.863747 -0.546586
+           271           73.481398  72.833617  65.706269  7.127348 -0.647781
+kNN        42            74.214437  75.791703  73.022143  2.769561  1.577266
+           137           73.440846  72.975618  73.194895 -0.219276 -0.465228
+           271           75.527873  74.290201  71.683052  2.607149 -1.237672
+repeat dataset mean over seeds
+ arm                   H_distance    H_local          X        H-X       H-D
+dataset   classifier                                                       
+adult     SVM          78.147133  78.145108  78.156720  -0.011612 -0.002025
+          kNN          74.266647  74.342777  74.254438   0.088339  0.076130
+bank      SVM          62.027952  62.101293  62.065316   0.035976  0.073341
+          kNN          64.172476  63.995699  63.161798   0.833901 -0.176777
+covertype SVM          51.437294  51.410368  45.179294   6.231075 -0.026926
+          kNN          64.345161  64.259743  64.680855  -0.421112 -0.085418
+mnist_784 SVM          97.114657  97.100560  96.801102   0.299458 -0.014097
+          kNN          95.585873  95.577907  95.504570   0.073337 -0.007965
+shuttle   SVM          72.802785  72.501299  46.627214  25.874086 -0.301486
+          kNN          73.601770  73.586412  65.565155   8.021256 -0.015358
+repeat positive arm         H-X  H-D
+classifier          
+SVM          12    7
+kNN          10    4
+repeat mean seed range dataset    classifier
+adult      SVM            0.080494
+           kNN            0.475541
+bank       SVM            0.122381
+           kNN            0.472546
+covertype  SVM            0.598586
+           kNN            0.601128
+mnist_784  SVM            0.088313
+           kNN            0.068292
+shuttle    SVM            6.687747
+           kNN           15.156498
+SENS seed42 all 12
+                accuracy  balanced_accuracy   macro_f1    roc_auc
+arm    value                                                    
+beta   0.10   89.400857          78.187741  79.448288  91.540771
+       0.30   89.389407          78.189275  79.444792  91.546547
+       0.50   89.386845          78.202399  79.463476  91.540651
+       0.70   89.402350          78.203408  79.459703  91.551626
+       0.90   89.277168          78.085734  79.317324  91.564384
+lambda 0.00   89.216440          75.731805  76.953287  92.021006
+       0.25   89.442844          76.723954  77.967556  91.951277
+       0.50   89.460576          77.445252  78.820287  91.869548
+       0.75   89.411505          78.079772  79.360310  91.704388
+       1.00   89.386845          78.202399  79.463476  91.540651
+SENS five by seed
+ sample_seed  arm     value
+42           beta    0.10     70.876329
+                     0.30     70.876329
+                     0.50     70.876329
+                     0.70     70.878456
+                     0.90     70.843916
+             lambda  0.00     66.099150
+                     0.25     68.051729
+                     0.50     69.660194
+                     0.75     70.805142
+                     1.00     70.876329
+137          beta    0.10     70.271856
+                     0.30     69.682234
+                     0.50     69.837030
+                     0.70     69.829147
+                     0.90     69.950390
+             lambda  0.00     65.492368
+                     0.25     67.023022
+                     0.50     68.413184
+                     0.75     69.624501
+                     1.00     69.837030
+271          beta    0.10     70.335857
+                     0.30     70.335857
+                     0.50     70.335857
+                     0.70     70.338929
+                     0.90     70.375533
+             lambda  0.00     65.706269
+                     0.25     67.295328
+                     0.50     70.053164
+                     0.75     70.361364
+                     1.00     70.335857
+sensitivity fixed beta dataset ranges dataset
+adult            0.067309
+bank             0.006504
+breast           0.189263
+covertype        0.112661
+heart-statlog    0.044180
+magic            0.016071
+mnist_784        0.010085
+page-blocks      0.435262
+segment          0.317567
+shuttle          0.000000
+vehicle          0.311226
+wine             1.711127
+PROF
+                                                   wall_s  peak_rss_mib  macro_f1
+dataset   n     kind     session                                                
+adult     2000  distance 20261214_164706_983    0.405804    536.062500  0.757298
+                local    20261214_164706_983    0.733044    536.062500  0.757298
+          10000 distance 20261214_164706_983    3.929416    536.062500  0.769540
+                local    20261214_164706_983    4.513929    536.062500  0.769540
+          20000 distance 20261214_164706_983   16.537893    626.445312  0.788162
+                local    20261214_164706_983   18.277645    627.300781  0.788445
+mnist_784 2000  distance 20261214_060219_1148   1.724230   1190.871094  0.921580
+                local    20261214_060219_1148   3.725213   1190.871094  0.921580
+          10000 distance 20261214_060219_1148  22.159792   1238.734375  0.950529
+                local    20261214_060219_1148  28.234377   1238.742188  0.949027
+          20000 distance 20261214_060219_1148  78.259633   1669.457031  0.972614
+                local    20261214_060219_1148  85.606677   1669.464844  0.972359
+STAGE 20k
+                                                   seconds  peak_rss_mib
+dataset   kind     stage                                               
+adult     distance Z_aggregation                 0.023127    523.324219
+                   classifier_fit                8.688946    626.445312
+                   exact_neighbor_search         4.996455    554.449219
+                   hybrid                        0.001157    523.324219
+                   predict_and_evaluate          1.966498    507.699219
+                   preprocessing                 0.943723    507.699219
+          local    Gamma                         0.085213    507.707031
+                   N_beta                        0.058668    523.332031
+                   Z_aggregation                 0.021178    523.332031
+                   classifier_fit                8.659464    627.300781
+                   exact_neighbor_search         5.030710    554.457031
+                   hybrid                        0.001135    523.332031
+                   predict_and_evaluate          1.979428    507.707031
+                   preprocessing                 0.966264    507.707031
+                   prototype_fit_and_bandwidth   0.792248    507.707031
+mnist_784 distance Z_aggregation                 0.078661   1190.921875
+                   classifier_fit               26.857404   1275.769531
+                   exact_neighbor_search        25.387785   1190.921875
+                   hybrid                        0.010922   1190.921875
+                   predict_and_evaluate         19.117728   1190.929688
+                   preprocessing                 6.568731   1669.457031
+          local    Gamma                         0.475228   1190.941406
+                   N_beta                        0.162511   1190.941406
+                   Z_aggregation                 0.081049   1190.941406
+                   classifier_fit               26.826393   1275.781250
+                   exact_neighbor_search        25.689661   1190.941406
+                   hybrid                        0.011486   1190.941406
+                   predict_and_evaluate         18.995872   1190.949219
+                   preprocessing                 7.159375   1669.464844
+                   prototype_fit_and_bandwidth   5.849987   1190.941406
+case support
+     dataset  query_row_id  label  reference_count  uncorrected_weight  corrected_support     Z  Z_distance_matched  Z_distance_tuned
+page-blocks             2      1             3930           11.493089           0.183333 0.960               0.960             0.960
+page-blocks             2      2              263            0.000000           0.000000 0.010               0.010             0.010
+page-blocks             2      3               22            0.000000           0.000000 0.010               0.010             0.010
+page-blocks             2      4               71            0.000000           0.000000 0.010               0.010             0.010
+page-blocks             2      5               92            0.000000           0.000000 0.010               0.010             0.010
+  mnist_784            17      0             1578            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      1             1800            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      2             1598            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      3             1632            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      4             1560            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      5             1443            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      6             1572            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      7             1667            0.000000           0.000000 0.005               0.005             0.005
+  mnist_784            17      8             1560            9.466825           0.239686 0.955               0.955             0.955
+  mnist_784            17      9             1590            0.000000           0.000000 0.005               0.005             0.005
+cases [('page-blocks', '1', {'X': '1', 'H_distance': '1', 'H_local': '1'}, {'id': 'c', 'k': 15, 'beta': 0.8, 'rho': 0.5, 'lam': 1.0}, [2, 9, 13, 30]), ('mnist_784', '8', {'X': '8', 'H_distance': '8', 'H_local': '8'}, {'id': 'c', 'k': 15, 'beta': 0.8, 'rho': 0.5, 'lam': 1.0}, [9])]
+neighbors                    relation                       w_D                            w_F                     
+                        min  max        sum       min       max        sum       min       max        sum
+dataset     label                                                                                        
+mnist_784   8      0.911886  1.0  14.911886  0.606531  0.676030   9.522387  0.575010  0.676030   9.466825
+page-blocks 1      0.958470  1.0  14.875218  0.606531  0.950065  11.578319  0.598217  0.949108  11.493089
+AUDIT COMPLETE

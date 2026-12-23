@@ -1,0 +1,205 @@
+[
+  {
+    "dataset": "wine",
+    "n_raw": 178,
+    "n_sample": 178,
+    "d": 13,
+    "classes": 3,
+    "categorical": [],
+    "sample_hash": "daad345da5e1bd19ba63d808a9048f8538f6325273706fc4a9a7de9605fad713",
+    "historical_data_match": true,
+    "source": {
+      "provider": "sklearn",
+      "identifier": "load_wine",
+      "requested_version": null
+    }
+  },
+  {
+    "dataset": "heart-statlog",
+    "n_raw": 270,
+    "n_sample": 270,
+    "d": 13,
+    "classes": 2,
+    "categorical": [],
+    "sample_hash": "3121f763a5a10a545418e765726a45c20731256abe5e40f55847234cad3255f1",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "heart-statlog",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "breast",
+    "n_raw": 569,
+    "n_sample": 569,
+    "d": 30,
+    "classes": 2,
+    "categorical": [],
+    "sample_hash": "34ccc70df48bf2d448542242057a8ffe5182eeee345628c8f6f11c913d5b45e4",
+    "historical_data_match": true,
+    "source": {
+      "provider": "sklearn",
+      "identifier": "load_breast_cancer",
+      "requested_version": null
+    }
+  },
+  {
+    "dataset": "vehicle",
+    "n_raw": 846,
+    "n_sample": 846,
+    "d": 18,
+    "classes": 4,
+    "categorical": [],
+    "sample_hash": "69148f3db44d5bd456b49331f3cd1850c2d752961d1f23637cd4fb7fa4f54283",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "vehicle",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "segment",
+    "n_raw": 2310,
+    "n_sample": 2310,
+    "d": 19,
+    "classes": 7,
+    "categorical": [],
+    "sample_hash": "a44a815611a7a04133c00db7f65b775e4866498a442f27a1132051e044fd968d",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "segment",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "page-blocks",
+    "n_raw": 5473,
+    "n_sample": 5473,
+    "d": 10,
+    "classes": 5,
+    "categorical": [],
+    "sample_hash": "edbfafc5ca9131af9b3753b3e13888cafeaf5a39981d3306d16514b5f742be8e",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "page-blocks",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "magic",
+    "n_raw": 19020,
+    "n_sample": 19020,
+    "d": 10,
+    "classes": 2,
+    "categorical": [],
+    "sample_hash": "bfd7218bf166592502a3cdd5611fb79f70c81f64af22e989194f953dcf334d4f",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "MagicTelescope",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "adult",
+    "n_raw": 48842,
+    "n_sample": 20000,
+    "d": 14,
+    "classes": 2,
+    "categorical": [
+      "age",
+      "workclass",
+      "education",
+      "marital-status",
+      "occupation",
+      "relationship",
+      "race",
+      "sex",
+      "capitalgain",
+      "capitalloss",
+      "hoursperweek",
+      "native-country"
+    ],
+    "sample_hash": "c42771e42e1052997a87aa304e21b4b1ad3b26073131c3fa59e37d715d11935a",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "adult",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "bank",
+    "n_raw": 45211,
+    "n_sample": 20000,
+    "d": 16,
+    "classes": 2,
+    "categorical": [
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V7",
+      "V8",
+      "V9",
+      "V11",
+      "V16"
+    ],
+    "sample_hash": "e078cdde00381303ce6172266515f17e6f2437b26cf1ca7fae0f7b14c5c27e79",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "bank-marketing",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "shuttle",
+    "n_raw": 58000,
+    "n_sample": 20000,
+    "d": 9,
+    "classes": 7,
+    "categorical": [],
+    "sample_hash": "6c68def7e9dd078d389e4abfb141a529a258e5c4ee009d49045867994302124f",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "shuttle",
+      "requested_version": 1
+    }
+  },
+  {
+    "dataset": "covertype",
+    "n_raw": 581012,
+    "n_sample": 20000,
+    "d": 54,
+    "classes": 7,
+    "categorical": [],
+    "sample_hash": "beb46bd0e717de76b76f1f978c3932c471fdfde5a78e6b27de0b6c9414d36eb2",
+    "historical_data_match": true,
+    "source": {
+      "provider": "sklearn",
+      "identifier": "fetch_covtype",
+      "requested_version": null
+    }
+  },
+  {
+    "dataset": "mnist_784",
+    "n_raw": 70000,
+    "n_sample": 20000,
+    "d": 784,
+    "classes": 10,
+    "categorical": [],
+    "sample_hash": "4082b2084ace076d0b94229569a525df023f2f66b803656967bfb8cfa6cc1709",
+    "historical_data_match": true,
+    "source": {
+      "provider": "openml",
+      "identifier": "mnist_784",
+      "requested_version": 1
+    }
+  }
+]

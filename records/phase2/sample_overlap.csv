@@ -1,0 +1,16 @@
+dataset,seed1,seed2,intersection
+adult,42,137,8158
+adult,42,271,8181
+adult,137,271,8199
+bank,42,137,8864
+bank,42,271,8872
+bank,137,271,8761
+covertype,42,137,691
+covertype,42,271,694
+covertype,137,271,700
+shuttle,42,137,6924
+shuttle,42,271,6975
+shuttle,137,271,6855
+mnist_784,42,137,5767
+mnist_784,42,271,5778
+mnist_784,137,271,5742

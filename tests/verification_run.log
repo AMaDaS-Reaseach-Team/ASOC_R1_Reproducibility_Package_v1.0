@@ -1,0 +1,136 @@
+Checking ASOC_R1_new_audit_backup_6 small data_cover.zip
+  breast 0
+  breast 1
+  breast 2
+  breast 3
+  breast 4
+  covertype 0
+  covertype 1
+  covertype 2
+  covertype 3
+  covertype 4
+  heart-statlog 0
+  heart-statlog 1
+  heart-statlog 2
+  heart-statlog 3
+  heart-statlog 4
+  page-blocks 0
+  page-blocks 1
+  page-blocks 2
+  page-blocks 3
+  page-blocks 4
+  segment 0
+  segment 1
+  segment 2
+  segment 3
+  segment 4
+  vehicle 0
+  vehicle 1
+  vehicle 2
+  vehicle 3
+  vehicle 4
+  wine 0
+  wine 1
+  wine 2
+  wine 3
+  wine 4
+Checking ASOC_R1_new_audit_backup_bank_shuttle.zip
+  bank 0
+  bank 1
+  bank 2
+  bank 3
+  bank 4
+  shuttle 0
+  shuttle 1
+  shuttle 2
+  shuttle 3
+  shuttle 4
+Checking ASOC_R1_new_audit_backup_magic_adult.zip
+  adult 0
+  adult 1
+  adult 2
+  adult 3
+  adult 4
+  magic 0
+  magic 1
+  magic 2
+  magic 3
+  magic 4
+Checking ASOC_R1_new_audit_backup_minst.zip
+  mnist_784 0
+  mnist_784 1
+  mnist_784 2
+  mnist_784 3
+  mnist_784 4
+{
+  "folds": 60,
+  "datasets": 12,
+  "inner_assignments": 514664,
+  "inner_in_outer_test": 0,
+  "bootstrap_dataset_order": [
+    "wine",
+    "heart-statlog",
+    "breast",
+    "vehicle",
+    "segment",
+    "page-blocks",
+    "magic",
+    "adult",
+    "bank",
+    "shuttle",
+    "covertype",
+    "mnist_784"
+  ],
+  "test_rows": 128666,
+  "serialization_mismatches": 55,
+  "oof_rows": 2058656,
+  "verified_cases": 169,
+  "metrics": 960,
+  "invariance": 960,
+  "calls": 1920,
+  "archive_comparable": 840,
+  "max_archive_abs": {
+    "accuracy": 1.1102230246251565e-16,
+    "macro_f1": 1.1102230246251565e-16,
+    "balanced_accuracy": 1.1102230246251565e-16
+  },
+  "archive_differences_gt_1e_12": {
+    "accuracy": 0,
+    "macro_f1": 0,
+    "balanced_accuracy": 0
+  },
+  "input_sha256": {
+    "ASOC_R1_new_audit_backup_6 small data_cover.zip": "098664af2b1baf819af93c6e7f5d429a44ae99091ee46771a21f7ecf7d620ed0",
+    "ASOC_R1_new_audit_backup_bank_shuttle.zip": "e804e0c3adc2e6058c31c9e24904e9fc0ac5d2430c2d8f8c3a7e4c18028f7747",
+    "ASOC_R1_new_audit_backup_magic_adult.zip": "664c962d31cdee4de0a8ea7eff3c68b3391b2bd014dc88b127b62b3deacef14f",
+    "ASOC_R1_new_audit_backup_minst.zip": "5fb0bb8ea398b30f42a821535f5bcf7510e0f3fde6491bac95146d21420add87"
+  },
+  "environment": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "smoke": false,
+    "models": [
+      "SVM",
+      "kNN",
+      "RF",
+      "XGB"
+    ],
+    "code_sha256": {
+      "run_audit.py": "e512a587c2cd9d08528711708bb4c100a4651f809b001c4f3bf97602d6f633d5",
+      "frozen_core.py": "63d002e01d2ac1d20579fe75afffcb0764feebc72f0548a1624207e338e3dee5"
+    }
+  }
+}
+classifier  X_mean_pct  D_mean_pct  H_mean_pct  Hdist_mean_pct  n  nonzero  mean_pp  median_pp  wins  ties  losses    W        p        rb    ci_low  ci_high  p_holm
+       SVM   76.953287   80.184628   80.711683       80.268627 12       11 0.443056  -0.002850     4     1       7 32.0 0.965820 -0.030303 -0.044555 1.340249     1.0
+       kNN   79.787382   80.595592   80.950136       80.517938 12       12 0.432199  -0.055307     4     0       8 24.0 0.266113 -0.384615 -0.408877 1.883246     1.0
+        RF   84.450695   84.196332   84.558919       84.225656 12       12 0.333262  -0.035555     5     0       7 30.0 0.518555  0.230769 -0.068516 0.878881     1.0
+       XGB   85.887400   85.816166   85.929527       85.483667 12       11 0.445859   0.049406     7     1       4 20.0 0.278320  0.393939 -0.032868 1.072226     1.0

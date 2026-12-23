@@ -1,0 +1,13 @@
+dataset,fold,classifier,local,distance
+adult,0,SVM,L_d,D_d
+adult,0,kNN,L_b,D_c
+adult,0,RF,L_a,D_d
+adult,0,XGB,L_d,D_a
+adult,1,SVM,L_a,D_a
+adult,1,kNN,L_b,D_b
+adult,1,RF,L_d,D_d
+adult,1,XGB,L_b,D_b
+adult,2,SVM,L_c,D_c
+adult,2,kNN,L_d,D_d
+adult,2,RF,L_a,D_a
+adult,2,XGB,L_a,D_c

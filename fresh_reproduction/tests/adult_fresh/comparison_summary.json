@@ -1,0 +1,20 @@
+{
+  "dataset": "adult",
+  "completed_folds": 3,
+  "n_predictions": 192000,
+  "n_prediction_differences": 0,
+  "n_fold_classifier_selections": 12,
+  "n_selection_matches": 12,
+  "metric_rows": 48,
+  "matching_macro_f1": 48,
+  "max_abs_macro_f1": 0.0,
+  "max_abs_accuracy": 0.0,
+  "max_abs_balanced_accuracy": 0.0,
+  "feature_calls": 48,
+  "elapsed_per_fold_seconds": {
+    "0": 344.9486282779999,
+    "1": 352.4288365550001,
+    "2": 353.74660562400004
+  },
+  "note": "Fresh fit on fixed original folds. Only one trial; no new label-perturbation run. No old fitted models used."
+}

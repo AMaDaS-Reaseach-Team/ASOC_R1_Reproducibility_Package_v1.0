@@ -1,0 +1,19 @@
+{
+  "dataset": "wine",
+  "completed_folds": 5,
+  "metric_rows": 80,
+  "n_predictions": 2848,
+  "n_prediction_differences": 3,
+  "n_fold_classifier_selections": 20,
+  "n_selection_matches": 18,
+  "matching_macro_f1": 78,
+  "max_abs_macro_f1": 0.029038112522685955,
+  "max_abs_accuracy": 0.02857142857142858,
+  "max_abs_balanced_accuracy": 0.022222222222222032,
+  "invariance_checks": 80,
+  "all_label_invariance_passed": true,
+  "feature_calls": 160,
+  "no_overlap_or_self": true,
+  "serialized_model_equal": 78,
+  "note": "Fresh full nested-CV and label perturbation. No old models reused."
+}

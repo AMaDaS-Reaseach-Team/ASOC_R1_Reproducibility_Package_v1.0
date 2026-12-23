@@ -1,0 +1,9 @@
+dataset,fold,category,eligible,query_id,true_label,X,D,Hdist,H,config,fallback
+synthetic_smoke,0,fuzzy_helps,3,50,1,2,2,2,1,L_c,False
+synthetic_smoke,0,fuzzy_hurts,2,5,2,1,1,2,1,L_c,False
+synthetic_smoke,0,both_correct,22,7,0,0,0,0,0,L_c,False
+synthetic_smoke,0,both_wrong,18,1,0,2,2,2,2,L_c,False
+synthetic_smoke,1,fuzzy_helps,0,,,,,,,,
+synthetic_smoke,1,fuzzy_hurts,1,43.0,2,2,2,2,1,L_a,False
+synthetic_smoke,1,both_correct,28,0.0,1,1,1,1,1,L_a,False
+synthetic_smoke,1,both_wrong,16,6.0,1,2,2,2,2,L_a,False

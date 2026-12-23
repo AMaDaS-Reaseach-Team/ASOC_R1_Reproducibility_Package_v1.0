@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "smoke": false,
+  "datasets": [
+    "wine",
+    "heart-statlog",
+    "breast",
+    "vehicle",
+    "segment",
+    "page-blocks",
+    "magic",
+    "adult",
+    "bank",
+    "shuttle",
+    "covertype"
+  ],
+  "iid_rows": 1540,
+  "inner_rows": 5280,
+  "purity_rows": 434664,
+  "grouped_rows": 120,
+  "historical_reused": true,
+  "external_included": false
+}
